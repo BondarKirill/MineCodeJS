@@ -1,61 +1,26 @@
 body {
-  
-font: 14px arial;
-  
-text-align: center;
-
+  font: 14px arial;
+  text-align: center;
 }
-
-
-
 #frame {
-  
-margin-top: 14px;
-  
-width: 440px;
-
+ margin-top: 14px;
+ width: 440px;
 }
-
-
-
 #left {
-  
-float: left;
-  
-width: 130px;
-
+ float: left;
+ width: 130px;
 }
-
-
-
 div.heading {
-  
-font: 20px arial;
-  
-font-weight: bold;
-  
-margin-bottom: 5px;
-
+ font: 20px arial;
+ font-weight: bold;
+ margin-bottom: 5px;
 }
-
-
-
 div.subheading {
-  
-font: 15px arial;
-  
-font-style: italic;
-  
-margin-bottom: 10px;
-
+ font: 15px arial;
+ font-style: italic;
+ margin-bottom: 10px;
 }
-
-
-
 div.field {
-  
-margin-bottom: 7px;
-  
-text-align: right;
-
+ margin-bottom: 7px;
+ text-align: right;
 }

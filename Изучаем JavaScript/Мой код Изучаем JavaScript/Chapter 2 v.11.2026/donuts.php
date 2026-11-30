@@ -5,7 +5,6 @@
       $name = $_POST['name'];
       $minutes = $_POST['pickupminutes'];
       $total = $_POST['total'];
-
       echo "<h1>Duncan's Just-In-Time Donuts</h1>";
       echo "<h2>Order Confirmation</h2>";
       echo "<strong>Order #" . $num . "</strong><br />";
